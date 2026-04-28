@@ -5,7 +5,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Change hyper-(jikl) to (←↑↓→) keys",
+                        "description": "Change hyper-(hjkl) to (←↑↓→) keys",
                         "manipulators": [
                             {
                                 "from": {
@@ -73,12 +73,6 @@
             },
             "name": "Default profile",
             "selected": true,
-            "simple_modifications": [
-                {
-                    "from": { "key_code": "escape" },
-                    "to": [{ "key_code": "caps_lock" }]
-                }
-            ],
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
         }
     ]

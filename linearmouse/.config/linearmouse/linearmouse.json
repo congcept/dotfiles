@@ -1,40 +1,35 @@
 {
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.10.2",
   "schemes" : [
     {
-      "scrolling" : {
-        "reverse" : {
-          "vertical" : true
-        }
-      },
-      "pointer" : {
-        "acceleration" : 1,
-        "disableAcceleration" : true
-      },
-      "buttons" : {
-        "universalBackForward" : true
-      },
       "if" : {
         "device" : {
-          "productID" : "0x1108",
           "category" : "mouse",
-          "vendorID" : "0x260d",
-          "productName" : "2.4G Receiver"
+          "productID" : "0x1108",
+          "productName" : "2.4G Receiver",
+          "vendorID" : "0x260d"
         }
-      }
-    },
-    {
-      "pointer" : {
-        "disableAcceleration" : false
       },
-      "if" : {
-        "device" : {
-          "productID" : "0x0",
-          "productName" : "Apple Internal Keyboard \/ Trackpad",
-          "vendorID" : "0x0",
-          "category" : "trackpad"
+      "pointer" : {
+        "acceleration" : "unset",
+        "disableAcceleration" : true,
+        "redirectsToScroll" : false,
+        "speed" : "unset"
+      },
+      "scrolling" : {
+        "modifiers" : {
+          "vertical" : {
+            "shift" : {
+              "scale" : 1,
+              "type" : "changeSpeed"
+            }
+          }
+        },
+        "reverse" : {
+          "horizontal" : false,
+          "vertical" : true
         }
       }
     }
-  ],
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.10.0"
+  ]
 }

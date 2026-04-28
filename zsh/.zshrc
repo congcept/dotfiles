@@ -9,7 +9,6 @@ source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 # history setup
@@ -28,6 +27,8 @@ bindkey '^[[B' history-search-forward
 # ---- Eza (better ls) -----
 
 alias ls="eza --icons=auto"
+alias img='chafa'
+
 # Generated for envman. Do not edit.
 [ -s "$HOME/.config/envman/load.sh" ] && source "$HOME/.config/envman/load.sh"
 
@@ -50,15 +51,9 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
-
 # Added by Antigravity
 export PATH="/Users/nguyenducthanhcong/.antigravity/antigravity/bin:$PATH"
-
-# Added by Antigravity
-export PATH="/Users/nguyenducthanhcong/.antigravity/antigravity/bin:$PATH"
-
-# Added by Antigravity
-export PATH="/Users/nguyenducthanhcong/.antigravity/antigravity/bin:$PATH"
+export CLASSPATH="/Users/nguyenducthanhcong/antlr4-4.9.2-complete.jar"
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
@@ -67,3 +62,4 @@ eval "$(zoxide init --cmd cd zsh)"
 export PATH="/opt/homebrew/opt/ruby/bin:$PATH"
 # ~/.zshrc
 
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
