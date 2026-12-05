@@ -4,9 +4,15 @@
 	process = git-lfs filter-process
 	required = true
 [user]
-	name = Công
-	email = iamsljacob@gmail.com
+	name = congcept
+	email = cong.ndt.24@gmail.com
 [init]
-	defaultBranch = master
+	defaultBranch = main
 [pull]
 	rebase = false
+[core]
+	excludesfile = /Users/nguyenducthanhcong/.gitignore_global
+	fsmonitor = true
+	untrackedCache = true
+[feature]
+	manyFiles = true

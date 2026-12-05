@@ -1,21 +1,19 @@
 return {
-  -- add gruvbox
-  { 
-   "ellisonleao/gruvbox.nvim",
+  {
+    "ellisonleao/gruvbox.nvim",
     opts = {
       transparent_mode = true,
-      styles = {
-        sidebars = "transparent",
-        floats = "transparent",
-      },
-    }, 
+    },
   },
 
-  -- Configure LazyVim to load gruvbox
   {
     "LazyVim/LazyVim",
     opts = {
       colorscheme = "gruvbox",
     },
-  }
+  },
+
+  -- Disable unused bundled colorschemes
+  { "folke/tokyonight.nvim", enabled = false },
+  { "catppuccin/nvim", enabled = false },
 }

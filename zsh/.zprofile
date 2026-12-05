@@ -11,3 +11,10 @@ eval $(/opt/homebrew/bin/brew shellenv)
 
 # Added by Obsidian
 export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/nguyenducthanhcong/.local/bin:$PATH"

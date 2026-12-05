@@ -1,0 +1,11 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "shift+alt+cmd+n",
+        "command": "explorer.newFolder"
+    },
+    {
+        "key": "alt+cmd+n",
+        "command": "explorer.newFile"
+    }
+]

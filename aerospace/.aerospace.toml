@@ -17,7 +17,9 @@ after-login-command = []
 # You can use it to add commands that run after AeroSpace startup.
 # 'after-startup-command' is run after 'after-login-command'
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
-after-startup-command = []
+after-startup-command = [
+  #'exec-and-forget borders style=square width=5.0 hidpi=on active_color=0xFFEBDDB2 inactive_color=0xFF504945 background_color=0xFF282828',
+]
 
 # Start AeroSpace at login
 start-at-login = true
@@ -65,12 +67,12 @@ preset = 'qwerty'
 #                 See:
 #                 https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [gaps]
-inner.horizontal = 10
-inner.vertical = 10
-outer.left = 30
-outer.bottom = 30
+inner.horizontal = 0
+inner.vertical = 0
+outer.left = 0
+outer.bottom = 0
 outer.top = 0
-outer.right = 30
+outer.right = 0
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -228,15 +230,15 @@ if.app-id = "com.apple.finder"
 run = ["layout floating"]
 
 [[on-window-detected]]
-if.app-id = 'com.mitchellh.ghostty'
+if.app-id = 'com.superlogical.rex'
 run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
-if.app-id = 'com.todesktop.230313mzl4w4u92'
+if.app-id = 'com.microsoft.VSCode'
 run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
-if.app-id = 'com.hnc.Discord'
+if.app-id = 'com.t3tools.t3code'
 run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
