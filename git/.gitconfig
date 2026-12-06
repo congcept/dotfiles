@@ -16,3 +16,15 @@
 	untrackedCache = true
 [feature]
 	manyFiles = true
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+[merge]
+	conflictStyle = zdiff3
+[rerere]
+	enabled = true
+[fetch]
+	prune = true
+	writeCommitGraph = true
+[gc]
+	writeCommitGraph = true

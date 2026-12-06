@@ -1,20 +1,25 @@
-export PATH=$PATH:/Users/nguyenducthanhcong/flutter/bin
+# Deduplicate PATH entries automatically
+typeset -U path PATH
 
-# Setting PATH for Python 3.12
-# The original version is saved in .zprofile.pysave
-PATH="/Library/Frameworks/Python.framework/Versions/3.12/bin:${PATH}"
+# Homebrew (inlined from `brew shellenv` to avoid subprocess on every login shell)
+export HOMEBREW_PREFIX="/opt/homebrew"
+export HOMEBREW_CELLAR="/opt/homebrew/Cellar"
+export HOMEBREW_REPOSITORY="/opt/homebrew"
+fpath[1,0]="/opt/homebrew/share/zsh/site-functions"
+export FPATH
+export INFOPATH="/opt/homebrew/share/info:${INFOPATH:-}"
+[ -z "${MANPATH-}" ] || {
+  export MANPATH="${MANPATH%"${MANPATH##*[!:]}"}"
+  export MANPATH=":${MANPATH#"${MANPATH%%[!:]*}"}"
+}
+
+path=(
+  "$HOME/.local/bin"
+  "/opt/homebrew/bin"
+  "/opt/homebrew/sbin"
+  "/Library/Frameworks/Python.framework/Versions/3.12/bin"
+  $path
+  "$HOME/flutter/bin"
+  "/Applications/Obsidian.app/Contents/MacOS"
+)
 export PATH
-
-eval "$(/opt/homebrew/bin/brew shellenv)"
-eval $(/opt/homebrew/bin/brew shellenv)
-
-
-# Added by Obsidian
-export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
-
-# Hermes Agent command
-case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/nguyenducthanhcong/.local/bin:$PATH"
